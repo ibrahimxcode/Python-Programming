@@ -1,5 +1,5 @@
 # In this program we're going to Find the area of Square.
-# Here is formula is Length * Length
+# Here is formula is side * side
 
 # First we take Length of square
 Side1 = int(input("Enter Side1 :-"))
