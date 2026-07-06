@@ -2,8 +2,8 @@
 # Here is formula is Length * Length
 
 # First we take Length of square
-Side1 = int(input("Enter Length1 :-"))
-Side2 = int(input("Enter Length2 :-"))
+Side1 = int(input("Enter Side1 :-"))
+Side2 = int(input("Enter Side2 :-"))
 
 # Here we calculate area of square and store in variable Area
 Area = Side1*Side2
