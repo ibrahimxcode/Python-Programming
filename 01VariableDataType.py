@@ -1,6 +1,6 @@
 # In this program we're going to see variable data types using Python
 
-# Different types of variables
+# Different types of Data types in Python
 A = 10              # Integer
 B = 20.5            # Float
 C = "Hello"         # String
